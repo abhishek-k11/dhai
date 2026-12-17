@@ -77,7 +77,3 @@ Train: upload `data/train.parquet` to Adaption and process it as an instruction 
 - **hand_written** (40): not made by the generator.
 
 An order counts as correct only if every item, quantity and unit is right. Equal amounts match (0.5 kg and 500 g), and common English names are accepted.
-
-## Licence
-
-Code, data and adapter: Apache 2.0, the same as the base model.
