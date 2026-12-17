@@ -88,7 +88,3 @@ Keep the prompt exactly as shown; the model was trained with it.
 - Two of the 600 generated test orders end an item with "do chahiye", which can also mean "want two". Their labels treat it as no quantity given.
 - Only text was tested, not speech. Regional words and other languages are not covered.
 - Show the parsed order to the customer before billing or packing.
-
-## AI assistance
-
-This project was built with Claude (Anthropic). Claude wrote the code, the data generator, the hand-written test orders and the first draft of this page, and ran the training and evaluation steps under my direction.
