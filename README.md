@@ -61,10 +61,6 @@ Train: upload `data/train.parquet` to Adaption and process it as an instruction 
 
 An order counts as correct only if every item, quantity and unit is right. Equal amounts match (0.5 kg and 500 g), and common English names are accepted.
 
-## AI assistance
-
-Built with Claude (Anthropic), which wrote the code, data generator, hand-written test orders and first draft of the docs.
-
 ## Licence
 
 Code, data and adapter: Apache 2.0, the same as the base model.
