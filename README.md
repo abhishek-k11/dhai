@@ -11,6 +11,23 @@ Indian shop orders use number words with no one-word English equivalent: *sava* 
 
 - **Model:** https://huggingface.co/not-abhii/adaption_kirana_order_to_json (loading code, training settings and limits)
 - **Benchmark run:** https://www.kaggle.com/code/abhish1412/dhai-benchmark-compare (every model's raw replies are in its output)
+- **Demo:** https://www.kaggle.com/code/abhish1412/dhai-quickstart
+- **Dataset:** https://huggingface.co/datasets/not-abhii/dhai-hinglish-kirana-orders
+
+## What it does
+
+Real replies from the released model, shortened to be easy to read:
+
+| Customer's message | Dhai's answer | |
+|---|---|---|
+| bhaiya dhai kilo aata aur paune do litre doodh | atta 2.5 kg, doodh 1.75 l | ✅ |
+| chini do kilo, doodh paune do litre, aur ande rehne do | chini 2 kg, doodh 1.75 l (eggs cancelled) | ✅ |
+| सवा किलो आटा और 6 अंडे | atta 1.25 kg, anda 6 pcs | ✅ |
+| bhaiya bread do | bread, no quantity, flagged to check with the customer | ✅ |
+| namaskar ji dhayi ltr sarso tel saath mein jaggery do | sarson ka tel **1.5 l** (should be 2.5 l), gud with no quantity | ❌ |
+| oye chhotu pachaas rupay ka gud ghar pe pahucha dena | "pachaas" for **₹60** (should be gud for ₹50) | ❌ |
+
+The first four are from the demo. The last two are from the benchmark and show its main weakness: number words spelled in a way it has not seen.
 
 ## Results
 
